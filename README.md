@@ -1,70 +1,112 @@
-# Getting Started with Create React App
+# 🖱️ Contador de Cliques
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## 📌 Resumo do Projeto
+Este projeto consiste no desenvolvimento de uma aplicação **React** que implementa
+um contador de cliques interativo. A cada clique no botão, o valor exibido na tela
+é incrementado em uma unidade.
+O projeto foi desenvolvido como parte do curso **DEVstart - SENAI**,
+utilizando React com hooks e estilização em CSS puro.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 📖 Introdução
+Este exercício tem como objetivo praticar os conceitos fundamentais do React:
+**componentes funcionais**, **estado (state)** e **eventos**. O contador de cliques
+é um exemplo clássico para entender como o React gerencia mudanças de estado e
+atualiza a interface automaticamente, sem manipulação direta do DOM.
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## ⚙️ Especificações do Projeto
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### 🗂️ Estrutura de Arquivos
+```
+contador-de-cliques/
+│
+├── public/             → Arquivos públicos e HTML base
+├── src/
+│   ├── App.js          → Componente raiz da aplicação
+│   ├── App.css         → Estilização global e centralização
+│   ├── Contador.js      → Componente do contador
+│   ├── Contador.css     → Estilização do contador
+│   └── index.js         → Ponto de entrada da aplicação
+├── package.json         → Dependências e scripts do projeto
+└── README.md             → Documentação do projeto
+```
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### 🧩 Componente Principal
+| Componente | Responsabilidade |
+|---|---|
+| `Contador` | Exibe o valor atual do contador e o botão de incremento |
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 📏 Requisitos Atendidos
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### 🔢 1. Estado do Contador
+- Uso do hook `useState` para armazenar o valor de `count`
+- Estado inicial definido como `0`
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### 🖱️ 2. Incremento por Clique
+- Função `incrementarContador` que atualiza o estado a cada clique
+- Evento `onClick` conectado ao botão
 
-### `npm run eject`
+### 🎨 3. Estilo e Interatividade
+- Layout centralizado vertical e horizontalmente na tela
+- Card com sombra e cantos arredondados
+- Fundo em gradiente moderno
+- Efeito `:hover` e `:active` no botão com transições suaves
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## ▶️ Como Executar o Projeto
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+1. Clone o repositório:
+```
+git clone https://github.com/Ailtss/contador-de-cliques.git
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+2. Acesse a pasta do projeto:
+```
+cd contador-de-cliques
+```
 
-## Learn More
+3. Instale as dependências:
+```
+npm install
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+4. Inicie a aplicação:
+```
+npm start
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+5. Acesse no navegador:
+```
+http://localhost:3000
+```
 
-### Code Splitting
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## 🚀 Tecnologias Utilizadas
+- React 18 (Create React App)
+- JavaScript (ES6+)
+- CSS3 (flexbox, transições, gradientes)
+- Hooks (`useState`)
 
-### Analyzing the Bundle Size
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## 👨‍💻 Autor - Ailton Gabriel
+Projeto desenvolvido como parte do curso **DEVstart - SENAI**.
 
-### Making a Progressive Web App
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 📌 Observação
+Este projeto demonstra conhecimentos em:
+- Componentização em React
+- Gerenciamento de estado com hooks (`useState`)
+- Manipulação de eventos (`onClick`)
+- Estilização moderna com CSS3
+- Boas práticas de organização de arquivos em projetos React
